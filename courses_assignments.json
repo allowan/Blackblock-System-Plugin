@@ -1,340 +1,98 @@
 {
-    "011179.01.2025FA: Web信息处理与应用": {
-        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_30554_1&url=",
+    "CS1508.02.2025SP: Matlab编程及其应用": {
+        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_28520_1&url=",
         "assignments": []
     },
-    "IS3002.01.2025FA: 复杂系统分析": {
-        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_31497_1&url=",
-        "assignments": []
-    },
-    "MARX1006.07.2025FA: 形势与政策(讲座)": {
-        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_31537_1&url=",
-        "assignments": []
-    },
-    "210002.01.2025FA: 操作系统": {
-        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_30712_1&url=",
+    "DS4001.01.2025SP: 人工智能原理与技术": {
+        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_28601_1&url=",
         "assignments": [
             {
-                "title": "第一次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_171117_1&course_id=_30712_1&group_id=&mode=view",
+                "title": "HW1-搜索",
+                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_161180_1&course_id=_28601_1&group_id=&mode=view",
                 "ddl": "",
                 "content": "",
                 "submitted": true
             },
             {
-                "title": "第二次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_171262_1&course_id=_30712_1&group_id=&mode=view",
+                "title": "HW2-强化学习",
+                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_161941_1&course_id=_28601_1&group_id=&mode=view",
                 "ddl": "",
                 "content": "",
                 "submitted": true
             },
             {
-                "title": "第三次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_171512_1&course_id=_30712_1&group_id=&mode=view",
+                "title": "HW3-贝叶斯网络",
+                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_162680_1&course_id=_28601_1&group_id=&mode=view",
                 "ddl": "",
                 "content": "",
                 "submitted": true
             },
             {
-                "title": "第四次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_171809_1&course_id=_30712_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第5次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_172336_1&course_id=_30712_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第6次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_172785_1&course_id=_30712_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第七次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173314_1&course_id=_30712_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第八次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173538_1&course_id=_30712_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第九次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173822_1&course_id=_30712_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "Lab1-Utils",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173832_1&course_id=_30712_1&group_id=&mode=view",
-                "ddl": "2026年1月4日 下午11:59",
-                "content": "六个实验中选择其中五个提交即可。",
-                "submitted": false
-            },
-            {
-                "title": "Lab2-System calls",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173833_1&course_id=_30712_1&group_id=&mode=view",
-                "ddl": "2026年1月4日 下午11:59",
-                "content": "六个实验中选择其中五个提交即可。",
-                "submitted": false
-            },
-            {
-                "title": "Lab3-Multithreading",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173834_1&course_id=_30712_1&group_id=&mode=view",
-                "ddl": "2026年1月4日 下午11:59",
-                "content": "六个实验中选择其中五个提交即可。",
-                "submitted": false
-            },
-            {
-                "title": "Lab4-Locks",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173835_1&course_id=_30712_1&group_id=&mode=view",
-                "ddl": "2026年1月4日 下午11:59",
-                "content": "六个实验中选择其中五个提交即可。",
-                "submitted": false
-            },
-            {
-                "title": "Lab5-Page table",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173836_1&course_id=_30712_1&group_id=&mode=view",
-                "ddl": "2026年1月4日 下午11:59",
-                "content": "六个实验中选择其中五个提交即可。",
-                "submitted": false
-            },
-            {
-                "title": "Lab6-File system",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173837_1&course_id=_30712_1&group_id=&mode=view",
-                "ddl": "2026年1月4日 下午11:59",
-                "content": "六个实验中选择其中五个提交即可。",
-                "submitted": false
-            },
-            {
-                "title": "第十次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_174110_1&course_id=_30712_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第11次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_174421_1&course_id=_30712_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "补交作业（1-11）",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_174468_1&course_id=_30712_1&group_id=&mode=view",
-                "ddl": "2026年1月18日 下午11:59",
-                "content": "补交的各次作业合成为1个pdf，pdf中每次作业请标注写清分开",
-                "submitted": false
-            }
-        ]
-    },
-    "210050.07.2025FA: 数字逻辑电路": {
-        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_30722_1&url=",
-        "assignments": [
-            {
-                "title": "第一章作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_171019_1&course_id=_30722_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第二次作业一",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_171312_1&course_id=_30722_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第二章作业二",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_171514_1&course_id=_30722_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第三章作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_172064_1&course_id=_30722_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第四章作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_172541_1&course_id=_30722_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第五章作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173016_1&course_id=_30722_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第六章作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173581_1&course_id=_30722_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第七章作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_174288_1&course_id=_30722_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第八章作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_174447_1&course_id=_30722_1&group_id=&mode=view",
+                "title": "Project：深度学习入门——自编码器生成任务",
+                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_162867_1&course_id=_28601_1&group_id=&mode=view",
                 "ddl": "",
                 "content": "",
                 "submitted": true
             }
         ]
     },
-    "210514.01.2025FA: 数据库基础": {
-        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_30750_1&url=",
+    "006502.04.2025SP: 信号与系统B": {
+        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_27917_1&url=",
         "assignments": [
             {
-                "title": "实验2、3、4报告",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_171699_1&course_id=_30750_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第三章作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_172505_1&course_id=_30750_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第四章作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_172527_1&course_id=_30750_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "实验五(大作业)实验报告",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_172963_1&course_id=_30750_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第五章作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173241_1&course_id=_30750_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第六章作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173589_1&course_id=_30750_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
+                "title": "第0次作业（测试用）",
+                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_159668_1&course_id=_27917_1&group_id=&mode=view",
+                "ddl": "10 ",
+                "content": "仅供测试，你们可以试试提交功能。",
+                "submitted": false
             }
         ]
     },
-    "210037.01.2025FA: 数理逻辑与图论": {
-        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_30714_1&url=",
+    "033002.01.2025SP: 信息论B": {
+        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_27965_1&url=",
         "assignments": []
     },
-    "MED1505.01.2025FA: 生理与健康": {
-        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_31889_1&url=",
+    "210004.01.2025SP: 密码学导论": {
+        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_27989_1&url=",
         "assignments": []
     },
-    "HS1638.01.2025FA: 考古与文物": {
-        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_31429_1&url=",
+    "MARX1013.15.2025SP: 毛泽东思想和中国特色社会主义理论体系概论": {
+        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_29078_1&url=",
         "assignments": []
     },
-    "011144.04.2025FA: 计算机网络": {
-        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_30546_1&url=",
+    "EE2503.03.2025SP: 电子线路实验": {
+        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_28691_1&url=",
+        "assignments": []
+    },
+    "IS4006.01.2025SP: 网络安全基础实践": {
+        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_28914_1&url=",
+        "assignments": []
+    },
+    "EE2003.01.2025SP: 计算机原理与嵌入式系统": {
+        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_28639_1&url=",
         "assignments": [
             {
-                "title": "2025计算机网络第一次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_170025_1&course_id=_30546_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
+                "title": "第8章作业 part3",
+                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_163169_1&course_id=_28639_1&group_id=&mode=view",
+                "ddl": "10 ",
+                "content": "最后一次作业，不用交，作业内容相关疑问直接在QQ群问",
+                "submitted": false
             },
             {
-                "title": "2025计算机网络第二次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_171144_1&course_id=_30546_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第三次作业（上）",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_172223_1&course_id=_30546_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "第三次作业（下）",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_172224_1&course_id=_30546_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "2025计算机网络第四次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_172606_1&course_id=_30546_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "2025计算机网络第五次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173145_1&course_id=_30546_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "2025第六章作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173528_1&course_id=_30546_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "2025计算机网络第七次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173752_1&course_id=_30546_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
-            },
-            {
-                "title": "2025计算机网络第八次作业",
-                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_173886_1&course_id=_30546_1&group_id=&mode=view",
-                "ddl": "",
-                "content": "",
-                "submitted": true
+                "title": "综合实验报告提交",
+                "url": "https://www.bb.ustc.edu.cn/webapps/assignment/uploadAssignment?content_id=_163467_1&course_id=_28639_1&group_id=&mode=view",
+                "ddl": "2025年6月15日 下午11:59",
+                "content": "所有内容放到同一个pdf文件中",
+                "submitted": false
             }
         ]
+    },
+    "PE00106.05.2025SP: 足球II": {
+        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_29716_1&url=",
+        "assignments": []
+    },
+    "PHYS1010.01.2025SP: 量子物理": {
+        "url": "https://www.bb.ustc.edu.cn/webapps/blackboard/execute/launcher?type=Course&id=_30272_1&url=",
+        "assignments": []
     }
 }

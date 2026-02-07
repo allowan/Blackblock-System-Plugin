@@ -5,8 +5,31 @@ from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.support.ui import WebDriverWait
+from selenium.common.exceptions import TimeoutException
 import time
 import json 
+import os
+
+
+def load_config():
+    config_path = os.path.join(os.path.dirname(__file__), "config.json")
+    with open(config_path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+def try_find(driver, by, value, timeout=3):
+    try:
+        return WebDriverWait(driver, timeout).until(
+            EC.presence_of_element_located((by, value))
+        )
+    except TimeoutException:
+        return None
+
+config = load_config()
+
+username = config["account"]["username"]
+password = config["account"]["password"]
+semester = config["semester"]
+
 
 courses={}
 service = ChromeService(executable_path="./chromedriver-win64/chromedriver.exe")
@@ -16,32 +39,53 @@ options.add_argument("--disable-gpu")  # 禁用 GPU
 options.add_argument("--blink-settings=imagesEnabled=false") # 不加载图片
 driver = webdriver.Chrome(service=service,options=options)
 
-
 driver.get('https://www.bb.ustc.edu.cn/')
-login_link = driver.find_element(By.LINK_TEXT, "登录") 
-login_link.click()
+
+MAX_STEP = 10  # 防死循环
+for _ in range(MAX_STEP):
+
+    print("当前标题:", driver.title)
+
+    # ① 校外登录跳转页
+    login_btn = try_find(driver, By.LINK_TEXT, "登录")
+    if login_btn:
+        print("检测到校外登录页，点击登录")
+        login_btn.click()
+        continue
+
+    # ② 统一身份认证页面
+    username_input = try_find(driver, By.ID, "nameInput")
+    password_input = try_find(driver, By.XPATH, "//input[@type='password']")
+    submit_btn = try_find(driver, By.ID, "submitBtn")
+
+    if username_input and password_input and submit_btn:
+        print("检测到统一身份认证页面，填写账号密码")
+        username_input.send_keys(username)
+        password_input.send_keys(password)
+        submit_btn.click()
+        continue
+
+    # ③ 教学平台中“统一身份认证登录”
+    cas_login = try_find(driver, By.LINK_TEXT, "统一身份认证登录")
+    if cas_login:
+        print("检测到教学平台入口，点击统一身份认证登录")
+        cas_login.click()
+        continue
+
+    # ④ 判断是否已经到目标个人主页
+    if "我的课程" in driver.page_source or "欢迎" in driver.title:
+        print("✅ 已进入个人主页")
+        break
+
+    time.sleep(1)
+else:
+    raise RuntimeError("登录流程异常，未能进入目标页面")
 
 
-username_input = WebDriverWait(driver, 100).until(
-    EC.visibility_of_element_located((By.ID, "nameInput"))
+course_links = driver.find_elements(
+    By.XPATH,
+    f"//a[contains(text(), '{semester}')]"
 )
-username_input.send_keys("PB23061079")
-password_input = driver.find_element(By.XPATH, "//input[@type='password']")
-password_input.send_keys("robin_008")  # 输入密码
-login_button = driver.find_element(By.ID, "submitBtn")
-login_button.click()
-
-WebDriverWait(driver, 10).until(
-    EC.title_is("网络教学平台-中国科学技术大学")
-)
-print("网页标题:", driver.title)
-login_link = driver.find_element(By.LINK_TEXT, "统一身份认证登录")
-login_link.click()
-
-WebDriverWait(driver, 10).until(
-    EC.title_contains("欢迎")
-)  
-course_links = driver.find_elements(By.XPATH, "//a[contains(text(), '2025FA')]")
 for link in course_links:
     course_name = link.text
     course_url = link.get_attribute("href")
